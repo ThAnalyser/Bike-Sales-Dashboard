@@ -20,7 +20,7 @@ The dataset includes:
 👨‍👩‍👧 Family: Number of Children
 🎯 Target Variable: Purchased Bike (Yes/No)
 
-### 🛠 Tools & Techniques
+ 🛠 Tools & Techniques
 Microsoft Excel
 Data Cleaning
 Pivot Tables
@@ -28,7 +28,7 @@ Pivot Charts
 Slicers
 Dashboard Design
 
-### 📈 Dashboard Highlights
+📈 Dashboard Highlights
  
 ✨ Interactive and user-friendly dashboard with:
 Dynamic filtering using slicers
@@ -36,25 +36,25 @@ Income vs Purchase analysis
 Age distribution insights
 Commute distance trends
 
-### 🔍 Key Insights
+ 🔍 Key Insights
 
-#### 💰 Income Matters
+ 💰 Income Matters
 
 Higher-income customers are more likely to purchase bikes.
 
-#### 👥 Age Group Trends
+ 👥 Age Group Trends
 
 Customers aged 30–50 show the highest purchase rates.
 
-#### 🚗 Commute Behavior
+ 🚗 Commute Behavior
 
 Moderate commute distances correlate with higher bike purchases.
 
-#### 👨‍👩‍👧 Family Influence
+ 👨‍👩‍👧 Family Influence
 
 Customers with fewer children are more likely to buy bikes.
 
-#### 🌍 Regional Trends
+ 🌍 Regional Trends
 
 Certain regions outperform others, enabling targeted marketing strategies.
 
@@ -81,7 +81,7 @@ Integrate with Power BI
 Apply Machine Learning models
 Automate real-time data updates
 
-Author - Hanzala Raja
+# Author - Hanzala Raja
 This project is part of my portfolio, showcasing the Excel skills essential for data analyst roles. If you have any questions, feedback, or would like to collaborate, feel free to get in touch!
 
 🤝 Let's Connect If you found this project useful or want to collaborate:
